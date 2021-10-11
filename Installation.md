@@ -1,5 +1,3 @@
-# Installation
-
 Installing vox is as easy as 1-2-3. *Literally*.
 
 ### 1. Add the script to your page.
