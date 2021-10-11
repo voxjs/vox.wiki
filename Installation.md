@@ -5,7 +5,7 @@ Installing vox is as easy as 1-2-3. *Literally*.
 ##### CDN
 
 ``` html
-<script src="vox.min.js"></script>
+<script src="https://unpkg.com/@voxjs/vox"></script>
 ```
 If you choose to [`defer`&#8599;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script#attr-defer) this script, you have to add [`type="module"`&#8599;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script#attr-type) to any inline scripts that depend on vox.
 
