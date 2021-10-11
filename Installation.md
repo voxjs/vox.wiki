@@ -24,7 +24,7 @@ import vox from '@voxjs/vox';
   ...lorem ipsum 🤪
 </div>
 ```
-[Learn more about `vox` attributes &#8594;]()
+[Learn more about `vox` attributes &#8594;](https://github.com/voxjs/vox/wiki/Attributes)
 
 ### 3. Initialize vox.
 
