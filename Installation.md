@@ -29,7 +29,7 @@ import vox from '@voxjs/vox';
   </div>
 </div>
 ```
-[Learn more about `vox` attributes &#8594;](https://github.com/voxjs/vox/wiki/Attributes)
+[Learn more about `vox` attributes &#8594;](https://github.com/voxjs/vox/wiki/API-Reference#attributes)
 
 ### 3. Initialize vox.
 
@@ -38,4 +38,4 @@ const app = vox();
 app.init();
 ```
 
-[Learn more about the `vox()` function &#8594;]()
+[Learn more about the `vox()` function &#8594;](https://github.com/voxjs/vox/wiki/API-Reference)
