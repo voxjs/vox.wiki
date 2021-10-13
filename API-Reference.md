@@ -1,6 +1,6 @@
-## Attributes
+### Attributes
 
-### `vox`
+**`vox`**
 ``` html
 <div vox="{
   foo: 1,
@@ -26,7 +26,7 @@
 </div>
 ```
 
-### `vox:for`
+**`vox:for`**
 ``` html
 <ol vox="{ items: [ '🌮', '🍩', '☕️' ] }">
   <li vox:for="(item in items)">
@@ -35,24 +35,24 @@
 </ol>
 ```
 
-### `vox:if`
+**`vox:if`**
 
-### `vox:el`
+**`vox:el`**
 
-### `vox:init`
+**`vox:init`**
 
-### `vox:attr`
+**`vox:attr`**
 
-### `vox:class`
+**`vox:class`**
 
-### `vox:event`
+**`vox:event`**
 
-### `vox:focus`
+**`vox:focus`**
 
-### `vox:run`
+**`vox:run`**
 
-### `vox:style`
+**`vox:style`**
 
-### `vox:exit`
+**`vox:exit`**
 
-### `vox:skip`
+**`vox:skip`**
