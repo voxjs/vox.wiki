@@ -20,8 +20,13 @@ import vox from '@voxjs/vox';
 ### 2. Add some vox attributes to your markup.
 
 ``` html
-<div vox="{ open: false }" vox:class="{ open }">
-  ...lorem ipsum 🤪
+<div vox="{ open: false }">
+  <button vox:onclick="open = !open">
+    click
+  </button>
+  <div vox:if="open">
+    ...
+  </div>
 </div>
 ```
 [Learn more about `vox` attributes &#8594;](https://github.com/voxjs/vox/wiki/Attributes)
