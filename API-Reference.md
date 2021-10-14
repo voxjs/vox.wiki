@@ -29,13 +29,23 @@
 **`vox:for`**
 ``` html
 <ol vox="{ items: [ '🌮', '🍩', '☕️' ] }">
-  <li vox:for="(item in items)">
+  <li vox:for="item in items">
     ...
   </li>
 </ol>
 ```
 
 **`vox:if`**
+``` html
+<div vox="{ ok: true }">
+  <div vox:if="ok">
+    it's ok!
+  </div>
+  <button vox:onclick="ok = false">
+    oh no.
+  </button>
+</div>
+```
 
 **`vox:el`**
 
