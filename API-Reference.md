@@ -51,6 +51,8 @@
 
 **`vox:init`**
 
+**`vox:aria`**
+
 **`vox:attr`**
 
 **`vox:class`**
